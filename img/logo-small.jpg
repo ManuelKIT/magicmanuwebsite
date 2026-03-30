@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic Manu</title>
+    <!-- Modern Typography: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Fixed Header with Centered Logo -->
+    <header class="header">
+        <div class="header-left hide-mobile">
+            <a href="#hello" class="nav-link">HELLO</a>
+        </div>
+        
+        <div class="logo">
+            <a href="#hello">
+                <img src="https://magicmanu.de/wp-content/uploads/2022/09/magicmanu_Zeichenflaeche-1-265x50.png" alt="Magic Manu">
+            </a>
+        </div>
+        
+        <div class="header-right hide-mobile">
+            <a href="#programm" class="nav-link">PROGRAMM</a>
+        </div>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="nav-toggle-label show-mobile">
+            <span></span>
+        </label>
+        
+        <nav class="nav mobile-nav">
+            <ul>
+                <li><a href="#hello">HELLO</a></li>
+                <li><a href="#programm">PROGRAMM</a></li>
+                <li><a href="#shows">SHOWS</a></li>
+                <li><a href="#booking">BOOKING</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Fixed Bottom Corners (Desktop only) -->
+    <div class="fixed-bottom hide-mobile">
+        <a href="#shows" class="nav-link bottom-left">SHOWS</a>
+        <div class="bottom-right">
+            <a href="#booking" class="nav-link">BOOKING</a>
+            <a href="https://www.instagram.com/magicmanu888" target="_blank" rel="noopener noreferrer" class="ig-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ig-icon"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section matching the screenshot -->
+        <section id="hello" class="hero-section">
+            <div class="hero-logo-center">
+                <img src="https://magicmanu.de/wp-content/uploads/2022/09/magicmanu_Zeichenflaeche-1-1920x365.png" alt="Magic Manu Huge Logo" class="parallax-element">
+            </div>
+        </section>
+
+        <!-- Programm Section -->
+        <section id="programm" class="content-section black-bg">
+            <div class="container">
+                <h2 class="section-title">PROGRAMM</h2>
+                
+                <div class="programm-part walkaround reveal-left">
+                    <div class="programm-text">
+                        <h3>Walkaround Performance</h3>
+                        <p><span style="color: #ffffff;">Die vielleicht informalste Art Ihre Gäste charmant und unaufdringlich zu Unterhalten.</span></p>
+                        <p>In diesem Format mischt sich Manuel unter Ihre Gäste und wird Teil der Gesellschaft, so geschieht Magie auf Augenhöhe und Ihre Gäste bekommen hautnah in den Genuss von <span class="accent-text">unfassbarer Magie</span> und wundervoller Unterhaltung.</p>
+                        <p>Diese Art der Unterhaltung ist nicht nur bei Firmen, sondern auch Privatleuten ungeheuer beliebt, da so <span class="text-blue-bold">Cocktailpartys, Messen, Stehempfänge</span> oder ähnliches unglaublich aufgelockert werden. Auch <span class="accent-text">Hochzeiten und Geburtstage</span> werden so noch mehr aufgewertet und es gibt wirklich nichts schöneres als gemeinsames Lachen und Staunen um das Eis zu brechen.</p>
+                    </div>
+                    <div class="programm-image">
+                        <img src="img/walkaround.jpg" alt="Walkaround Performance Magic Manu">
+                    </div>
+                </div>
+
+                <div class="programm-part closeup-stage reveal-right">
+                    <div class="programm-image hide-mobile-img">
+                        <img src="img/closeup.jpg" alt="Close-up und Bühnenshow Magic Manu">
+                    </div>
+                    <div class="programm-text">
+                        <h3>Close-up und Bühnenshow</h3>
+                        <p>Die klassische Bühnenshow ist wohl <span class="text-blue-bold">die beste Möglichkeit eine große Gruppe an Gästen gemeinsam zu unterhalten</span>. Dabei muss nicht zwangsläufig eine Bühne vorhanden sein. Wichtig ist nur dass alle Gäste einen guten Blick haben.</p>
+                        <p>Die Show ist sowohl für kleinere Gruppen von unter 10 Leuten bis hin zu 300 Leuten spielbar und auch in der Länge modular zu sehen. Längen von 10 – 45 Minuten sind problemlos umsetzbar. Die Bühnenshow kann auch in Verbindung mit der Walkaround Performance gebucht werden und so für ein rundes Gesamtpaket sorgen.</p>
+                        <p>Wofür auch immer Sie sich interessieren, schreiben Sie mich an und ich mache Ihnen ein <a href="#booking" class="accent-text" style="text-decoration: underline;">unverbindliches Angebot</a>.</p>
+                    </div>
+                    <!-- Need to render image AFTER text on mobile, so we duplicate and hide on desktop or flex-reverse -->
+                    <div class="programm-image show-mobile-img">
+                        <img src="img/closeup.jpg" alt="Close-up und Bühnenshow Magic Manu">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Shows Section (Image Gallery Proposal) -->
+        <section id="shows" class="content-section shows-section black-bg">
+            <h2 class="section-title">SHOWS</h2>
+            
+            <div class="gallery-marquee">
+                <div class="gallery-track">
+                    <!-- Original 5 Images -->
+                    <div class="gallery-item"><img src="img/show%20(1).JPG" alt="Show Photo 1"></div>
+                    <div class="gallery-item"><img src="img/show%20(2).JPG" alt="Show Photo 2"></div>
+                    <div class="gallery-item"><img src="img/show%20(3).JPG" alt="Show Photo 3"></div>
+                    <div class="gallery-item"><img src="img/show%20(4).JPG" alt="Show Photo 4"></div>
+                    <div class="gallery-item"><img src="img/show%20(5).JPG" alt="Show Photo 5"></div>
+                    
+                    <!-- Duplicated 5 Images for Infinite Scroll -->
+                    <div class="gallery-item"><img src="img/show%20(1).JPG" alt="Show Photo 1"></div>
+                    <div class="gallery-item"><img src="img/show%20(2).JPG" alt="Show Photo 2"></div>
+                    <div class="gallery-item"><img src="img/show%20(3).JPG" alt="Show Photo 3"></div>
+                    <div class="gallery-item"><img src="img/show%20(4).JPG" alt="Show Photo 4"></div>
+                    <div class="gallery-item"><img src="img/show%20(5).JPG" alt="Show Photo 5"></div>
+                </div>
+            </div>
+            
+            <!-- Reverse Track -->
+            <div class="gallery-marquee" style="margin-top: 2rem;">
+                <div class="gallery-track reverse">
+                    <!-- Original 5 Images -->
+                    <div class="gallery-item"><img src="img/show%20(6).jpg" alt="Show Photo 6"></div>
+                    <div class="gallery-item"><img src="img/show%20(7).jpg" alt="Show Photo 7" style="object-position: center top;"></div>
+                    <div class="gallery-item"><img src="img/show%20(8).jpg" alt="Show Photo 8"></div>
+                    <div class="gallery-item"><img src="img/show%20(9).jpg" alt="Show Photo 9"></div>
+                    <div class="gallery-item"><img src="img/show%20(10).jpg" alt="Show Photo 10"></div>
+                    
+                    <!-- Duplicated 5 Images -->
+                    <div class="gallery-item"><img src="img/show%20(6).jpg" alt="Show Photo 6"></div>
+                    <div class="gallery-item"><img src="img/show%20(7).jpg" alt="Show Photo 7" style="object-position: center top;"></div>
+                    <div class="gallery-item"><img src="img/show%20(8).jpg" alt="Show Photo 8"></div>
+                    <div class="gallery-item"><img src="img/show%20(9).jpg" alt="Show Photo 9"></div>
+                    <div class="gallery-item"><img src="img/show%20(10).jpg" alt="Show Photo 10"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking" class="content-section booking-section">
+            <div class="container">
+                <div class="booking-box">
+                    <h2 class="section-title">BOOKING</h2>
+                    <p>Bringe magische Momente auf dein nächstes Event. Egal ob Firmenfeier, Hochzeit oder Geburtstag – Magic Manu macht jede Veranstaltung unvergesslich.</p>
+                    
+                    <button class="btn btn-primary" id="openBookingBtn">Jetzt anfragen</button>
+                    
+                    <div class="booking-form-wrapper" id="bookingFormContainer">
+                        <form action="mailto:info@magicmanu.de" method="POST" enctype="text/plain" class="booking-form">
+                            <textarea name="Nachricht" rows="5" placeholder="Deine magische Nachricht..." required></textarea>
+                            <button type="submit" class="btn btn-primary form-submit-btn">Absenden</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="#hello" class="footer-logo">Magic Manu</a>
+            <div class="footer-links">
+                <a href="imprint.html">IMPRINT</a>
+                <span>|</span>
+                <a href="privacy-policy.html">PRIVACY POLICY</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Anti-Gravity Scroll & Reveal Script -->
+    <script>
+        // Parallax Effect for Huge Logo
+        const parallaxEl = document.querySelector('.parallax-element');
+        window.addEventListener('scroll', () => {
+            const scrolled = window.scrollY;
+            if(parallaxEl) {
+                // translate downwards relative to its scroll to make it look slower moving up
+                parallaxEl.style.transform = `translateY(${scrolled * 0.4}px)`;
+            }
+        });
+
+        // Intersection Observer for Reveal Elements
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('reveal-active');
+                } else {
+                    entry.target.classList.remove('reveal-active');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.reveal-left, .reveal-right, .section-title').forEach(el => observer.observe(el));
+
+        // Booking Form Toggle
+        const openBtn = document.getElementById('openBookingBtn');
+        const formContainer = document.getElementById('bookingFormContainer');
+        if (openBtn && formContainer) {
+            openBtn.addEventListener('click', () => {
+                formContainer.classList.add('open');
+                openBtn.style.display = 'none';
+            });
+        }
+    </script>
+</body>
+</html>
