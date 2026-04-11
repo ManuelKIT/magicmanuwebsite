@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -70,9 +71,9 @@
                 <div class="programm-part walkaround reveal-left">
                     <div class="programm-text">
                         <h3>Walkaround Performance</h3>
-                        <p><span style="color: #ffffff;">Die vielleicht informalste Art Ihre Gäste charmant und unaufdringlich zu Unterhalten.</span></p>
+                        <p><span style="color: #ffffff;">Die vielleicht ungezwungenste Art, Ihre Gäste charmant und unaufdringlich zu unterhalten.</span></p>
                         <p>In diesem Format mischt sich Manuel unter Ihre Gäste und wird Teil der Gesellschaft, so geschieht Magie auf Augenhöhe und Ihre Gäste bekommen hautnah in den Genuss von <span class="accent-text">unfassbarer Magie</span> und wundervoller Unterhaltung.</p>
-                        <p>Diese Art der Unterhaltung ist nicht nur bei Firmen, sondern auch Privatleuten ungeheuer beliebt, da so <span class="text-blue-bold">Cocktailpartys, Messen, Stehempfänge</span> oder ähnliches unglaublich aufgelockert werden. Auch <span class="accent-text">Hochzeiten und Geburtstage</span> werden so noch mehr aufgewertet und es gibt wirklich nichts schöneres als gemeinsames Lachen und Staunen um das Eis zu brechen.</p>
+                        <p>Diese Art der Unterhaltung ist nicht nur bei Firmen, sondern auch bei Privatleuten sehr beliebt, da so <span class="text-white-bold">Cocktailpartys, Messen, Stehempfänge</span> oder  ähnliches aufgelockert werden. Auch <span class="accent-text">Hochzeiten und Geburtstage</span> werden so noch mehr aufgewertet und es gibt wirklich nichts Schöneres, als gemeinsames Lachen und Staunen, um das Eis zu brechen.</p>
                     </div>
                     <div class="programm-image">
                         <img src="img/walkaround.jpg" alt="Walkaround Performance Magic Manu">
@@ -85,8 +86,8 @@
                     </div>
                     <div class="programm-text">
                         <h3>Close-up und Bühnenshow</h3>
-                        <p>Die klassische Bühnenshow ist wohl <span class="text-blue-bold">die beste Möglichkeit eine große Gruppe an Gästen gemeinsam zu unterhalten</span>. Dabei muss nicht zwangsläufig eine Bühne vorhanden sein. Wichtig ist nur dass alle Gäste einen guten Blick haben.</p>
-                        <p>Die Show ist sowohl für kleinere Gruppen von unter 10 Leuten bis hin zu 300 Leuten spielbar und auch in der Länge modular zu sehen. Längen von 10 – 45 Minuten sind problemlos umsetzbar. Die Bühnenshow kann auch in Verbindung mit der Walkaround Performance gebucht werden und so für ein rundes Gesamtpaket sorgen.</p>
+                        <p>Die klassische Bühnenshow ist wohl <span class="text-white-bold">die beste Möglichkeit eine große Gruppe an Gästen gemeinsam zu unterhalten</span>. Dabei muss nicht zwangsläufig eine Bühne vorhanden sein. Wichtig ist nur, dass alle Gäste gut sehen können, wo der Zauberer steht.</p>
+                        <p>Die Show ist sowohl für kleinere Gruppen von unter 10 Leuten bis hin zu 300 Leuten spielbar und auch in der Länge modular anpassbar. Auch längere Vorführungen von bis zu 45 Minuten sind problemlos umsetzbar. Die Bühnenshow kann zudem in Verbindung mit der Walkaround Performance gebucht werden und so für ein rundes Gesamtpaket sorgen.</p>
                         <p>Wofür auch immer Sie sich interessieren, schreiben Sie mich an und ich mache Ihnen ein <a href="#booking" class="accent-text" style="text-decoration: underline;">unverbindliches Angebot</a>.</p>
                     </div>
                     <!-- Need to render image AFTER text on mobile, so we duplicate and hide on desktop or flex-reverse -->
@@ -147,15 +148,13 @@
                     <h2 class="section-title">BOOKING</h2>
                     <p>Bringe magische Momente auf dein nächstes Event. Egal ob Firmenfeier, Hochzeit oder Geburtstag – Magic Manu macht jede Veranstaltung unvergesslich.</p>
                     
-                    <button class="btn btn-primary" id="openBookingBtn">Jetzt anfragen</button>
-                    
-                    <div class="booking-form-wrapper" id="bookingFormContainer">
-                        <form id="bookingForm" class="booking-form">
-                            <input type="text" id="bookingName" name="Name" placeholder="Dein Name" required>
-                            <input type="email" id="bookingEmail" name="Email" placeholder="Deine E-Mail-Adresse" required>
-                            <textarea id="bookingMessage" name="Nachricht" rows="4" placeholder="Deine magische Nachricht..." required></textarea>
-                            <button type="submit" class="btn btn-primary form-submit-btn">Absenden</button>
-                        </form>
+                    <div class="contact-details" style="margin-top: 3rem;">
+                        <p style="font-size: 1.5rem; font-weight: 800; color: #ffffff; margin-bottom: 0.5rem;">
+                            <a href="mailto:info@magicmanu.de" style="text-decoration: none; color: #ffffff;">info@magicmanu.de</a>
+                        </p>
+                        <p style="font-size: 1.5rem; font-weight: 800; color: #ffffff;">
+                            <a href="tel:+491781808418" style="text-decoration: none; color: #ffffff;">+49 178 18 08 418</a>
+                        </p>
                     </div>
                 </div>
             </div>
@@ -180,7 +179,6 @@
         window.addEventListener('scroll', () => {
             const scrolled = window.scrollY;
             if(parallaxEl) {
-                // translate downwards relative to its scroll to make it look slower moving up
                 parallaxEl.style.transform = `translateY(${scrolled * 0.4}px)`;
             }
         });
@@ -195,35 +193,56 @@
                 }
             });
         }, { threshold: 0.15 });
-
         document.querySelectorAll('.reveal-left, .reveal-right, .section-title').forEach(el => observer.observe(el));
 
-        // Booking Form Toggle
-        const openBtn = document.getElementById('openBookingBtn');
-        const formContainer = document.getElementById('bookingFormContainer');
-        if (openBtn && formContainer) {
-            openBtn.addEventListener('click', () => {
-                formContainer.classList.add('open');
-                openBtn.style.display = 'none';
+        // Mobile Menu Auto-Close
+        document.querySelectorAll('.mobile-nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                const navToggle = document.getElementById('nav-toggle');
+                if (navToggle) navToggle.checked = false;
             });
-        }
+        });
 
-        // Custom Form Submit via Mailto 
-        const mailForm = document.getElementById('bookingForm');
-        if (mailForm) {
-            mailForm.addEventListener('submit', function(e) {
-                e.preventDefault(); // Verhindern der Browser Warnung "not secure" beim Senden
-                
-                const name = document.getElementById('bookingName').value;
-                const email = document.getElementById('bookingEmail').value;
-                const msg = document.getElementById('bookingMessage').value;
-                
-                const subject = encodeURIComponent("Booking Anfrage von " + name);
-                const body = encodeURIComponent(msg + "\n\n-----------------\nKontakt-Details:\nName: " + name + "\nE-Mail: " + email);
-                
-                window.location.href = "mailto:info@magicmanu.de?subject=" + subject + "&body=" + body;
-            });
-        }
+
+        // JS Marquee Native Scroll Support
+        const marquees = document.querySelectorAll('.gallery-marquee');
+        marquees.forEach(marquee => {
+            const track = marquee.querySelector('.gallery-track');
+            if(!track) return;
+            
+            const isReverse = track.classList.contains('reverse');
+            let isScrolling = true;
+
+            if (isReverse) {
+                marquee.scrollLeft = track.scrollWidth / 2;
+            }
+
+            function scrollLoop() {
+                if (isScrolling) {
+                    if (!isReverse) {
+                        marquee.scrollLeft += 1;
+                        if (marquee.scrollLeft >= track.scrollWidth / 2) {
+                            marquee.scrollLeft = 0;
+                        }
+                    } else {
+                        marquee.scrollLeft -= 1;
+                        if (marquee.scrollLeft <= 0) {
+                            marquee.scrollLeft = track.scrollWidth / 2;
+                        }
+                    }
+                }
+                requestAnimationFrame(scrollLoop);
+            }
+            requestAnimationFrame(scrollLoop);
+
+            // Halt animation on touch/drag/hover
+            marquee.addEventListener('touchstart', () => { isScrolling = false; }, {passive: true});
+            marquee.addEventListener('mouseenter', () => { isScrolling = false; });
+            marquee.addEventListener('mouseleave', () => { isScrolling = true; });
+
+            // Toggle scroll on click (overrides touchstart pause if tapped)
+            marquee.addEventListener('click', () => { isScrolling = !isScrolling; });
+        });
     </script>
 </body>
 </html>
