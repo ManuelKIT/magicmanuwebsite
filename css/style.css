@@ -371,14 +371,14 @@ a {
 }
 
 .accent-text {
-    color: var(--accent-blue);
+    color: #ffffff;
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
 
-.text-blue-bold {
-    color: var(--accent-blue);
+.text-white-bold {
+    color: #ffffff;
     font-weight: 800;
     text-transform: uppercase;
 }
@@ -451,9 +451,23 @@ a {
     display: none;
 }
 
+/* Marquee Native Scroll Container */
+.gallery-marquee {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    cursor: grab;
+    -webkit-overflow-scrolling: touch;
+}
+.gallery-marquee::-webkit-scrollbar {
+    display: none;
+}
+.gallery-marquee:active {
+    cursor: grabbing;
+}
+
 /* Shows Section Gallery Marquee */
 .shows-section {
-    overflow: hidden; /* Prevent horizontal scrollbar */
     padding-bottom: 8rem;
     width: 100vw;
     position: relative;
@@ -472,17 +486,14 @@ a {
     display: flex;
     gap: 2rem;
     padding: 0 1rem;
-    animation: scroll-left 40s linear infinite;
     width: max-content;
 }
 
 .gallery-track.reverse {
-    animation: scroll-right 40s linear infinite;
+    /* JS Handles reverse direction by decrementing scrollLeft */
 }
 
-.gallery-track:hover {
-    animation-play-state: paused;
-}
+/* Optional Pause on Desktop hover is now handled via JS mouseenter/leave */
 
 .gallery-item {
     width: 400px;
@@ -506,15 +517,7 @@ a {
     transform: scale(1.05); /* Anti-Gravity hover pop */
 }
 
-@keyframes scroll-left {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(calc(-50% - 1rem)); }
-}
-
-@keyframes scroll-right {
-    0% { transform: translateX(calc(-50% - 1rem)); }
-    100% { transform: translateX(0); }
-}
+/* CSS Keyframes removed since JS requestAnimationFrame handles scrollLeft precisely now */
 
 @media (max-width: 600px) {
     .show-item {
